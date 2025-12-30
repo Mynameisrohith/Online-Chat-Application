@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Project Name
 
 One On One Chat application | Spring boot & WebSocket | By Alibou
@@ -75,3 +76,7 @@ This project is mainly implement using the following technologies
 
 ---
 
+=======
+# Online_One_to_One_Chat-Application
+Using this you can chat with multiple online users built using springboot websockets
+>>>>>>> 0bf90754a75c628ec6aae984e212f91d3b437e5a
